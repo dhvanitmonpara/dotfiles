@@ -6,6 +6,9 @@
 
 # Periodic auto-update on Zsh startup: 'ask' or 'no'.
 # You can manually run `z4h update` to update everything.
+
+[[ -f ~/.profile ]] && source ~/.profile
+
 zstyle ':z4h:' auto-update      'no'
 # Ask whether to auto-update this often; has no effect if auto-update is 'no'.
 zstyle ':z4h:' auto-update-days '28'
@@ -101,6 +104,7 @@ EDITOR=nvim
 
 # Define aliases.
 alias tree='tree -a -I .git'
+alias watch-sensors="watch -n 1 sensors"
 
 # Add flags to existing aliases.
 alias ls="${aliases[ls]:-ls} -A"
